@@ -52,3 +52,4 @@ Navigate to the client directory: cd client
 Install dependencies: npm install
 
 Launch the application: npm start
+# zorynA
