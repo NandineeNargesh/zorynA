@@ -5,7 +5,8 @@ const userSchema = new mongoose.Schema({
     email: { type: String, required: true, unique: true },
     role: { 
         type: String, 
-        enum: ['Manager', 'Sales', 'Legal', 'Finance', 'Accountant', 'Analyst'], 
+        enum: ['Admin', 'Viewer'], 
+        default: 'Viewer',
         required: true 
     }
 });

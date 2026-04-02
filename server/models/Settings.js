@@ -1,10 +1,10 @@
 const mongoose = require('mongoose');
 
 const SettingsSchema = new mongoose.Schema({
-    id: { type: String, default: "global_config" }, // We only need one record
-    notificationsEnabled: { type: Boolean, default: true },
-    defaultCommissionRate: { type: Number, default: 5 },
-    autoRenewal: { type: Boolean, default: false }
+    id: { type: String, default: "user_preference" },
+    currency: { type: String, default: "INR" }, // Finance Dashboard ke liye
+    darkMode: { type: Boolean, default: false }, // UI enhancement
+    notificationsEnabled: { type: Boolean, default: true }
 });
 
 module.exports = mongoose.model('Settings', SettingsSchema);

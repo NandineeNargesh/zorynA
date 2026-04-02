@@ -5,8 +5,8 @@ const API = axios.create({
     baseURL: 'http://localhost:5000/api',
 });
 
-// GET: To fulfill the Account Manager and Analyst stories (viewing data)
-export const fetchContracts = () => API.get('/contracts/list');
+// GET: Zoryn Requirement - Transactions ki list mangwana
+export const fetchTransactions = () => API.get('/transactions/list');
 
-// POST: To fulfill the Contract Manager and Sales stories (saving data)
-export const createContract = (contractData) => API.post('/contracts/create', contractData);
+// POST: Zoryn Requirement - Nayi Transaction (Income/Expense) save karna
+export const createTransaction = (transactionData) => API.post('/transactions/create', transactionData);
